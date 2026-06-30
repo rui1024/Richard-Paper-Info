@@ -1,0 +1,4 @@
+interface:
+  display_name: "Richard Paper Info"
+  short_description: "Lookup paper metadata and official code."
+  default_prompt: "Use $paper-info to find basic information for a paper title, URL, or method name."
